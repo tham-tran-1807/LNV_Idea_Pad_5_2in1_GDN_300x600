@@ -1,0 +1,2 @@
+# LNV_Idea_Pad_5_2in1_GDN_300x600
+LNV_Idea_Pad_5_2in1_GDN_300x600
